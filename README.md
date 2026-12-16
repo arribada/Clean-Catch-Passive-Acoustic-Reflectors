@@ -10,4 +10,4 @@ Read more about [Clean Catch](https://www.cleancatchuk.com/)
 
 ## Passive Acoustic Reflectors
 
-The headline Passive Acoustic Reflector's (PAR) design and manufacturing files have been made available and published under a CERN v1.2 open licence. PARs are a proposed alternative to the more commonly known pinger and have been designed to reflect clicks produced by echolocating cetaceans, helping to increase the acoustic visibility of fishing nets with an aim to reducing the accidental entanglement and bycatch of cetaceans.
+The headline Passive Acoustic Reflector's (PAR) design and manufacturing files have been made available and published under a CERN v1.2 open licence. PARs are a proposed alternative to the more commonly known pinger. Headline PARs act as both floats and acoustically reflective reflectors, passively reflecting clicks produced by echolocating cetaceans to increase the acoustic visibility of fishing nets. The introduction of low-cost PARs on gillnets aims to reduce the accidental entanglement and bycatch of cetaceans.
